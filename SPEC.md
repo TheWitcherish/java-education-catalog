@@ -71,6 +71,18 @@ The Foojay Java in Education Catalog is a community-driven catalog of Java learn
 - **Description:** A collection of tutorials on how to get started with Jakarta EE.
 - **Links:** [Website](https://jakarta.ee/learn/)
 
+### CyberJAR
+
+- **Badges:** Website, Video
+- **Description:** YouTube channel with bleeding-edge Java tech insights. Hardcore content on Java and Spring, experiments with GraalVM, and state-of-the-art container images for Java.
+- **Links:** [YouTube](https://www.youtube.com/@cbrjar)
+
+### Java-Success
+
+- **Badges:** Website
+- **Description:** 800+ Java and Big Data interview questions and answers. A comprehensive preparation resource covering Java development, enterprise frameworks, system design, coding challenges, and architectural patterns for beginners through experienced professionals.
+- **Links:** [Website](https://www.java-success.com/)
+
 ## Tutorials
 
 ### Foojay Java Quick Start
@@ -138,7 +150,23 @@ The Foojay Java in Education Catalog is a community-driven catalog of Java learn
 - **Links:** 
   - [Website](https://www.pi4j.com/examples/jbang/) 
   - [Repository](https://github.com/Pi4J/pi4j-jbang)
- 
+
+### Pi4J LED Playground
+
+- **Badges:** Raspberry Pi
+- **Description:** A community hub for LED projects on the Raspberry Pi using the Pi4J library. Consolidates examples, documentation, and educational materials covering LED fundamentals, PWM techniques, and practical implementations for Java developers, educators, and makers.
+- **Links:**
+  - [Website](https://igfasouza.github.io/pi4j-led-playground/)
+  - [Repository](https://github.com/igfasouza/pi4j-led-playground)
+
+### Pi4J Sense HAT Playground
+
+- **Badges:** Raspberry Pi
+- **Description:** A central hub for everything related to the Raspberry Pi Sense HAT and Pi4J. Combines examples, documentation, and educational materials to help developers, educators, and makers work with Sense HAT hardware using Java.
+- **Links:**
+  - [Website](https://igfasouza.github.io/pi4j-sensehat-playground/)
+  - [Repository](https://github.com/igfasouza/pi4j-sensehat-playground)
+
 ---
 
 ## Footer
@@ -146,4 +174,3 @@ The Foojay Java in Education Catalog is a community-driven catalog of Java learn
 Foojay Java in Education Catalog. Contributions welcome on [GitHub](https://github.com/foojayio/java-education-catalog).
 
 This website and the workflow are based on the work done by [James Ward](https://github.com/jamesward) for [ai4jvm.com](https://ai4jvm.com/).
-
